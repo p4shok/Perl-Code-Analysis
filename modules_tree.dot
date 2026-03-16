@@ -1,0 +1,4 @@
+digraph PerlProject {
+    rankdir=TB;
+    node [shape=box, fontname="Arial"];
+}
