@@ -1,0 +1,6 @@
+services:
+  perl-cgi-app:
+    build: .
+    container_name: perl_static_analysis
+    ports:
+      - "8080:80"

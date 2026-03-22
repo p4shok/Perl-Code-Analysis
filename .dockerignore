@@ -1,0 +1,6 @@
+.git
+.gitignore
+report.txt
+modules_tree.dot
+modules_tree.png
+tmp

@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Perl Static Analysis</title>
+  <style>
+    :root {
+      --bg: #f5f7fb;
+      --panel: #ffffff;
+      --text: #1f2937;
+      --muted: #6b7280;
+      --primary: #2563eb;
+      --border: #dbe3ef;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: linear-gradient(180deg, #eef4ff 0%, var(--bg) 220px);
+      color: var(--text);
+    }
+    .page {
+      max-width: 1040px;
+      margin: 0 auto;
+      padding: 24px;
+    }
+    .hero {
+      padding: 48px 0 18px;
+    }
+    .hero__content {
+      background: linear-gradient(135deg, #1d4ed8, #2563eb 60%, #3b82f6);
+      color: #fff;
+      border-radius: 20px;
+      padding: 32px;
+      box-shadow: 0 18px 40px rgba(37, 99, 235, 0.20);
+    }
+    .badge {
+      display: inline-block;
+      margin-bottom: 12px;
+      padding: 6px 10px;
+      border-radius: 999px;
+      background: rgba(255,255,255,0.15);
+      font-size: 12px;
+      font-weight: bold;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+    }
+    h1, h2 { margin-top: 0; }
+    h1 { margin-bottom: 10px; font-size: 40px; }
+    .lead {
+      margin: 0;
+      max-width: 760px;
+      font-size: 18px;
+      line-height: 1.6;
+    }
+    .panel {
+      background: var(--panel);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 24px;
+      margin-bottom: 20px;
+      box-shadow: 0 6px 24px rgba(15, 23, 42, 0.05);
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 16px;
+    }
+    .card {
+      padding: 18px;
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      background: #fff;
+    }
+    .button {
+      display: inline-block;
+      margin-top: 16px;
+      padding: 12px 18px;
+      border-radius: 10px;
+      background: var(--primary);
+      color: #fff;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    code {
+      background: #eef2ff;
+      color: #1e3a8a;
+      padding: 2px 6px;
+      border-radius: 6px;
+    }
+  </style>
+</head>
+<body>
+  <main class="page">
+    <section class="hero">
+      <div class="hero__content">
+        <span class="badge">Home</span>
+        <h1>Perl Static Analysis</h1>
+        <p class="lead">Analyze a Perl program through a browser. Upload the main file and get a dependency tree, Halstead metrics, and McCabe complexity in a readable report.</p>
+        <a class="button" href="/cgi-bin/project_metrics.cgi">Open analyzer</a>
+      </div>
+    </section>
+
+    <section class="panel">
+      <h2>How it works</h2>
+      <div class="grid">
+        <div class="card">
+          <h3>1. Upload</h3>
+          <p>Select the main <code>.pl</code> file of your Perl application.</p>
+        </div>
+        <div class="card">
+          <h3>2. Analyze</h3>
+          <p>The server computes dependency information, Halstead metrics, and McCabe complexity.</p>
+        </div>
+        <div class="card">
+          <h3>3. Review</h3>
+          <p>You get a tree image, text report, and DOT source on one result page.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+</body>
+</html>
